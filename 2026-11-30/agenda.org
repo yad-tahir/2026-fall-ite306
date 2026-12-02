@@ -1,0 +1,10 @@
+* Systemd - Part 1
+[ArchWiki] Systemd
+
+- [X] What is a service/daemon?
+- [X] What is systemd
+- [X] Command: systemctl (start, status, list-units, --failed, restart)
+- [X] H.W. systemctl reload
+- [X] Command: systemctl mask/unmask, disable/enable
+- [ ] Explaining the *booting* processes
+- [ ] Command: systemctl isolate
