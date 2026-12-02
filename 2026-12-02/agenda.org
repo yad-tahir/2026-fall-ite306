@@ -1,0 +1,10 @@
+* Systemd - Part 2
+
+- [X] Recap - Part 1
+- [X] systemctl isolate
+- [X] systemctl set-default
+- [X] systemd-analyze [blame/critical-chain]
+- [X] journald and logs
+- [X] journalctl
+- [X] H.W. journalctl --since
+- [X] H.W. journalctl --until
